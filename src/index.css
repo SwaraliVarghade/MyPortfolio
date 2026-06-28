@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#020617;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* Animated Background */
+
+.gradient-bg{
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  background:
+    radial-gradient(circle at 10% 20%,#06b6d4 0%,transparent 30%),
+    radial-gradient(circle at 80% 10%,#8b5cf6 0%,transparent 30%),
+    radial-gradient(circle at 50% 80%,#ec4899 0%,transparent 30%);
+  filter:blur(120px);
+  opacity:.35;
+}
+
+.glass{
+  background:rgba(255,255,255,.05);
+  backdrop-filter:blur(15px);
+  border:1px solid rgba(255,255,255,.1);
+}
