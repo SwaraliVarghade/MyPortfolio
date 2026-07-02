@@ -3,7 +3,7 @@ function Experience() {
     {
       role: "Software Trainee",
       company: "Aavid Software",
-      duration: "2025 - Present",
+      duration: "May 2026 - Jun 2026",
       description: [
         "Developed and maintained responsive web applications using React.js, JavaScript, HTML, CSS, and Tailwind CSS.",
         "Implemented state management using Redux Toolkit to handle application data efficiently and improve user experience.",

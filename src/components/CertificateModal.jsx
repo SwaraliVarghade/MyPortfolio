@@ -16,6 +16,7 @@ function CertificateModal({ certificate, onClose }) {
         <img
           src={certificate.image}
           alt={certificate.title}
+          style={{"height": "80vh"}}
           className="w-full rounded-2xl"
         />
 

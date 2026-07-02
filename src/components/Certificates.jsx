@@ -1,26 +1,31 @@
 import { useState } from "react";
 import CertificateModal from "./CertificateModal";
 
-// import amdocs from "../assets/certificates/amdocs.jpg";
-// import javaCert from "../assets/certificates/java.jpg";
-// import webDev from "../assets/certificates/webdev.jpg";
+import amdocs from "../assets/amdocs.png";
+import javaCert from "../assets/java_full_stack.jpeg";
+import projFundamentals from "../assets/project_management_fundamentals.png";
+import database from "../assets/database.png"
 
 function Certificates() {
   const [selectedCertificate, setSelectedCertificate] = useState(null);
 
   const certificates = [
     {
-      title: "Corporate Employability Program (CEP) - Amdocs",
-      // image: amdocs,
-    },
-    {
       title: "Java Certification",
-      // image: javaCert,
+      image: javaCert,
     },
     {
-      title: "Web Development Certification",
-      // image: webDev,
+      title: "Project Management Fundamentals",
+      image: projFundamentals,
     },
+    {
+      title: "Corporate Employability Program (CEP) - Amdocs",
+      image: amdocs,
+    },
+    {
+      title: "Databases for Developers: Foundations",
+      image: database,
+    }
   ];
 
   return (
@@ -32,7 +37,7 @@ function Certificates() {
         Certificates
       </h2>
 
-      <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+      <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-8">
 
         {certificates.map((certificate) => (
           <div

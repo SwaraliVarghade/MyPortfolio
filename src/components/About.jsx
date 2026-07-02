@@ -27,7 +27,7 @@ function About() {
           </p>
 
           <p className="leading-8 text-slate-300 mt-4">
-            Currently working as a Software Trainee, I have experience
+            Recently completed my internship as a Software Trainee, I have experience
             developing React applications, integrating REST APIs,
             implementing state management using Redux Toolkit, and
             building full-stack projects from concept to deployment.

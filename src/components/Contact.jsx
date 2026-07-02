@@ -130,41 +130,6 @@ function Contact() {
                 </div>
               </div>
             </a>
-
-            {/* Location */}
-            <div className="glass rounded-2xl p-6 hover:border-cyan-400 transition-all duration-300">
-              <div className="flex items-center gap-4">
-                <FaMapMarkerAlt className="text-cyan-400 text-2xl" />
-
-                <div>
-                  <h3 className="font-semibold">
-                    Location
-                  </h3>
-
-                  <p className="text-slate-300">
-                    Pune, Maharashtra, India
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            {/* Career Focus */}
-            <div className="glass rounded-2xl p-6 hover:border-cyan-400 transition-all duration-300">
-              <div className="flex items-center gap-4">
-                <FaBriefcase className="text-cyan-400 text-2xl" />
-
-                <div>
-                  <h3 className="font-semibold">
-                    Career Focus
-                  </h3>
-
-                  <p className="text-slate-300">
-                    Java Developer • Full Stack Developer
-                  </p>
-                </div>
-              </div>
-            </div>
-
           </div>
 
         </div>
